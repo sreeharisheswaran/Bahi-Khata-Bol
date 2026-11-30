@@ -1,0 +1,10 @@
+{
+  "name": "bahi-khata-bol",
+  "version": "1.0.0",
+  "description": "Voice-first udhaar ledger for India's kirana shopkeepers (Hindi / Punjabi / Marathi).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "dependencies": {}
+}

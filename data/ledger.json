@@ -1,0 +1,50 @@
+{
+ "customers": [
+  {
+   "id": "wkzssf0j",
+   "name": "शर्मा",
+   "lang": "hi",
+   "phone": "9025065191",
+   "lastTs": 1796057058858
+  },
+  {
+   "id": "faktpk6i",
+   "name": "मीणा",
+   "lang": "hi",
+   "phone": "",
+   "lastTs": 1796057261979
+  }
+ ],
+ "entries": [
+  {
+   "id": "9f4u39qf",
+   "customerId": "wkzssf0j",
+   "type": "udhaar",
+   "amount": 340,
+   "due": null,
+   "transcript": "शर्मा के 340 लेक",
+   "ts": 1796057007752,
+   "voided": false
+  },
+  {
+   "id": "qxpwhjqj",
+   "customerId": "wkzssf0j",
+   "type": "payment",
+   "amount": 200,
+   "due": null,
+   "transcript": "शर्मा ने 200 दिए",
+   "ts": 1796057058858,
+   "voided": false
+  },
+  {
+   "id": "1a9h70p0",
+   "customerId": "faktpk6i",
+   "type": "udhaar",
+   "amount": 500,
+   "due": null,
+   "transcript": "500",
+   "ts": 1796057261979,
+   "voided": true
+  }
+ ]
+}
